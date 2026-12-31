@@ -27,12 +27,9 @@ A lightweight task management application built with:
 ## Installation
 
 ### 1. Clone the Repository
-```bash
-git clone https://github.com/your-username/simple-task-manager.git
-cd simple-task-manager
+git clone https://github.com/your-username/simple-task-manager.gi
 
 ### 2. Set Up Virtual Environment
-```bash
 python3 -m venv venv
 source venv/bin/activate  # Mac/Linux
 pip install -r requirements.txt
@@ -42,10 +39,9 @@ pip install -r requirements.txt
 2. Create a new project
 3. Enable "Google Sign-In" API
 4. Create OAuth credentials (Web Application type)
-5. Add these to your `.env` file:
-   ```plaintext
-   GOOGLE\_CLIENT\_ID=your-client-id
-   GOOGLE\_CLIENT\_SECRET=your-client-secret
+5. Add these to your .env file:
+   GOOGLE_CLIENT_ID=your-client-id
+   GOOGLE_CLIENT_SECRET=your-client-secret
 
 ### 4. Initialize Database
 flask shell
@@ -56,14 +52,10 @@ flask shell
 ---
 
 ## Running the Application
-```bash
 source venv/bin/activate
 flask run
 
-markdown
-
-
-Visit `http://localhost:5000` in your browser.
+Visit http://localhost:5000 in your browser.
 
 ---
 
@@ -112,9 +104,9 @@ MIT License - Free to use and modify.
 ## Contributing
 Contributions are welcome! Please follow these steps:
 1. Fork the repository
-2. Create a new branch (`git checkout -b feature/your-feature`)
-3. Commit your changes (`git commit -m 'Add some feature'`)
-4. Push to the branch (`git push origin feature/your-feature`)
+2. Create a new branch (git checkout -b feature/your-feature)
+3. Commit your changes (git commit -m 'Add some feature')
+4. Push to the branch (git push origin feature/your-feature)
 5. Open a Pull Request
 
 ---
